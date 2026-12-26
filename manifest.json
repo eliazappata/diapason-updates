@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-26T19:20:00.000Z",
+  "web": {
+    "version": "7.7.0",
+    "url": "",
+    "sha256": "",
+    "sizeBytes": 0
+  },
+  "android": {
+    "version": "7.7.0",
+    "buildNumber": 26,
+    "url": "",
+    "sha256": "",
+    "sizeBytes": 0
+  },
+  "windows": {
+    "version": "7.7.0",
+    "url": "",
+    "sha256": "",
+    "sizeBytes": 0
+  },
+  "changelog": "Repository aggiornamenti Diapason pronto. Le prossime release pubblicheranno qui manifest.json, webapp.html, Diapason-Android.apk e Diapason-Windows-x64.exe."
+}
