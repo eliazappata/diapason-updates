@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T20:17:48.305Z",
+  "generatedAt": "2026-12-27T00:53:02.268Z",
   "web": {
-    "version": "7.7.1",
-    "url": "https://github.com/eliazappata/diapason-updates/releases/download/v7.7.1/webapp.html",
-    "sha256": "5faac3b6add28a55baafce6e16d12e1c03183a39993883f64c127121ebf31908",
-    "sizeBytes": 599897
+    "version": "7.8.0",
+    "url": "https://github.com/eliazappata/diapason-updates/releases/download/v7.8.0/webapp.html",
+    "sha256": "ad665b0610cd1e5d1a4f2e87854bb4294cf197ea2db38b2c7818a51510883b23",
+    "sizeBytes": 674283
   },
   "android": {
-    "version": "7.7.1",
-    "buildNumber": 27,
-    "url": "https://github.com/eliazappata/diapason-updates/releases/download/v7.7.1/Diapason-Android.apk",
-    "sha256": "ef9918953705d5b0e45f500ab523b6f3a848fda76c8fc0ff6806347288b80186",
-    "sizeBytes": 17965243
+    "version": "7.8.0",
+    "buildNumber": 28,
+    "url": "https://github.com/eliazappata/diapason-updates/releases/download/v7.8.0/Diapason-Android.apk",
+    "sha256": "827fd2cea1c0d1a15fc5d1704c64a126a60f975683df14f94e61701d660fca45",
+    "sizeBytes": 17981211
   },
   "windows": {
-    "version": "7.7.1",
-    "url": "https://github.com/eliazappata/diapason-updates/releases/download/v7.7.1/Diapason-Windows-x64.exe",
-    "sha256": "5b1329d2490b578c306fc10024b431b6cb5c83b94e26592b4ea179dea1bf816f",
-    "sizeBytes": 8418304
+    "version": "7.8.0",
+    "url": "https://github.com/eliazappata/diapason-updates/releases/download/v7.8.0/Diapason-Windows-x64.exe",
+    "sha256": "cc807f11ca7c228587587a3112ce64edebf8d77e6e4198cb242c2091b469e1e7",
+    "sizeBytes": 8492544
   },
-  "changelog": "Release Diapason v7.7.1 (aggiornamenti in-app GitHub, animazioni GPU fluide e Google Sign-In Web)"
+  "changelog": "Release Diapason v7.8.0 (Agenda Mese/Giorno stile Google Calendar, promemoria con notifiche Android e orologio 24h, Impostazioni riordinate)"
 }
