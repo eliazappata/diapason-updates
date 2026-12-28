@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T21:10:20.416Z",
+  "generatedAt": "2026-12-28T08:59:29.464Z",
   "web": {
-    "version": "7.8.1",
-    "url": "https://github.com/eliazappata/diapason-updates/releases/download/v7.8.1/webapp.html",
-    "sha256": "e237d443da9a40f4ac46f598d3f33cc0b28a61c5475e5ad288f1670a43e23f5c",
-    "sizeBytes": 685814
+    "version": "7.8.2",
+    "url": "https://github.com/eliazappata/diapason-updates/releases/download/v7.8.2/webapp.html",
+    "sha256": "7ee35b7f23462d0d1c30e69ed8433ae11c3155470ddbca62f425a36fee65209d",
+    "sizeBytes": 687824
   },
   "android": {
     "version": "7.8.1",
@@ -20,5 +20,5 @@
     "sha256": "0a2a22f70a0685022e0b264276bf4e6e2491f3d9d20eac8b5679b753ae6e0a94",
     "sizeBytes": 8503808
   },
-  "changelog": "Release Diapason v7.8.1 (Logo scuola nell'intestazione, profilo compatto, topbar #FFFFFF, Impostazioni senza glitch con cache Admin 0-read, colonna Allievo dinamica)"
+  "changelog": "Release Diapason v7.8.2 (Assistenza Colleghi persistente all'avvio su Android/Windows/Web, storage Single Source of Truth senza duplicazioni)"
 }
