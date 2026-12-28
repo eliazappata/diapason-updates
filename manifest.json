@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T08:59:29.464Z",
+  "generatedAt": "2026-12-28T12:34:01.083Z",
   "web": {
-    "version": "7.8.2",
-    "url": "https://github.com/eliazappata/diapason-updates/releases/download/v7.8.2/webapp.html",
-    "sha256": "7ee35b7f23462d0d1c30e69ed8433ae11c3155470ddbca62f425a36fee65209d",
-    "sizeBytes": 687824
+    "version": "7.8.3",
+    "url": "https://github.com/eliazappata/diapason-updates/releases/download/v7.8.3/webapp.html",
+    "sha256": "cf791f9c88c6c1082ff960fa72f13a87176567e2fd39ab8345272b22beadf56d",
+    "sizeBytes": 687870
   },
   "android": {
     "version": "7.8.1",
@@ -15,10 +15,10 @@
     "sizeBytes": 17984567
   },
   "windows": {
-    "version": "7.8.1",
-    "url": "https://github.com/eliazappata/diapason-updates/releases/download/v7.8.1/Diapason-Windows-x64.exe",
-    "sha256": "0a2a22f70a0685022e0b264276bf4e6e2491f3d9d20eac8b5679b753ae6e0a94",
-    "sizeBytes": 8503808
+    "version": "7.8.3",
+    "url": "https://github.com/eliazappata/diapason-updates/releases/download/v7.8.3/Diapason-Windows-x64.exe",
+    "sha256": "31baa637c739275329144c7efa4d77a8bd5a2e03afc8dca4a8b4df89882a29a8",
+    "sizeBytes": 8513024
   },
-  "changelog": "Release Diapason v7.8.2 (Assistenza Colleghi persistente all'avvio su Android/Windows/Web, storage Single Source of Truth senza duplicazioni)"
+  "changelog": "Release Diapason v7.8.3 (Windows HiDPI PerMonitorV2, nitidezza font/layer ClearType e logo 360x160)"
 }
